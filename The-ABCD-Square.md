@@ -6,3 +6,7 @@ Lets say, Jim is on a business trip for one day in Toronto, Canada. He has to at
 
 
 If we could recommend a hotel to Jim before he arrives in Toronto which is very close to all- a great breakfast place, a coffee shop and a Bar cum dinner spot, it would be so much better as he wouldn't have to waste time in traffic. The idea here is to filter out a hotel which is the least far from this cluster- which has All- Brunch-Coffee-Dinner (A-B-C-D). 
+
+This could be done by leveraging foursquare API to call for nearest coffee shops, breakfast places and dinner places within the minimum radius and then plotting it on a folium map along with the hotel we selected. 
+
+Then we can introduce a function which can calculate the total distance one needs to cover around the neighborhood for getting dinner, coffee and brunch. Finally we can use the min () function to see which has the least walking distance, and that is our choice of hotel. 
