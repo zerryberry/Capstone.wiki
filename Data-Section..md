@@ -2,8 +2,8 @@ Data Section 
 
 Data used here-  
 
-Postal codes and borough names data
-Latitude and longitude data for each neighborhood
+* Postal codes and borough names data
+* Latitude and longitude data for each neighborhood
 
 For finding out the ABCD cluster and the hotels, we use the Toronto postal code data from Wikipedia page. The table consists of Postal codes, name of each borough and neighborhood of Toronto, Canada. We clean the data, remove the rows with unassigned borough, and put the same borough to neighborhood with no name- for the sake of clustering points here. We can scrape the html page using Python's Beautiful Soup and get the table into a data frame. 
 
